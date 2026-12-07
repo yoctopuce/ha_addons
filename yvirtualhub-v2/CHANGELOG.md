@@ -1,3 +1,13 @@
+## 2.1.17294
+
+- Add built-in trusted certificate store
+- Improve handling of web server TLS certificate
+- Improve self-signed certificate security (now using P-384)
+- Improve file manager compatibility with older browsers
+- Enable IPv6 support by default
+- Fix security vulnerability (details to come later)
+
+
 ## 2.1.15932
 
 - Add import button for easier to VirtualHub for Web

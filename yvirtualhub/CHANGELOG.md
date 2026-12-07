@@ -1,3 +1,9 @@
+## 1.11.17294
+
+- Fix security vulnerability (details to come later)
+- Improve UI responsiveness
+
+
 ## 1.11.15932
 
 - Add import button for easier to VirtualHub for Web
