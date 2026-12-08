@@ -1,3 +1,8 @@
+## 2.1.17343
+
+- Fix crash on startup when using no_https option
+
+
 ## 2.1.17294
 
 - Add built-in trusted certificate store
