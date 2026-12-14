@@ -1,3 +1,8 @@
+## 2.1.17460
+
+- Fix security vulnerability (details to be published later, kudos to kta1kri for finding it and reporting it)
+
+
 ## 2.1.17343
 
 - Fix crash on startup when using no_https option

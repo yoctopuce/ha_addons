@@ -1,3 +1,8 @@
+## 1.11.17460
+
+- Fix security vulnerability (details to be published later, kudos to kta1kri for finding it and reporting it)
+
+
 ## 1.11.17294
 
 - Fix security vulnerability (details to come later)
